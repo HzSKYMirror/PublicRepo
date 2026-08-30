@@ -1,0 +1,5 @@
+proxies:
+  - name: SKYMirror-HK
+    type: socks5
+    server: 10.0.0.151
+    port: 31266
