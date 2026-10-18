@@ -3,6 +3,10 @@ proxies:
     type: socks5
     server: 10.0.0.151
     port: 31266
+  - name: SKYMirror-AliCloud
+    type: socks5
+    server: 10.0.0.150
+    port: 31266
 proxy-groups:
   - name: 🚀 节点选择
     type: select
