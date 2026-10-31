@@ -12,7 +12,7 @@
 # mod_version: latest mod version for in-game update notices | 模组最新版本号,用于进世界更新提示
 # mod_url: download page (https only) | 下载页(仅 https)
 
-mod_version = "26.11.5"
+mod_version = "26.11.1"
 mod_url = "https://git.skymirror.top/SKYMirror/PublicRepo"
 
 relays = [
