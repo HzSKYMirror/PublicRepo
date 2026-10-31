@@ -4,10 +4,21 @@
 # relays:EasyTier peer URL 列表(协议支持 tcp/udp/txt/wss/ws/wg/quic/faketcp),
 #        云端优先;云端不可达或数据异常时回退本地缓存/内置节点。
 #        仅做流量中转,无法解密房间内容。
-# mod_version:模组最新版本号,高于本地版本时进世界会提示更新;mod_url:下载页(必须 https)。
-# 注意:模组会校验条目合法性(协议白名单/长度/数量上限≤16/自动去重),非法条目直接丢弃。
+# # 云镜互联 (SKYMirrorLink) — Public relay nodes & update check | 公共中转节点 + 更新检查
+# Fetched by the mod at startup and every 10 minutes | 模组启动时及每 10 分钟拉取:
+#   https://git.skymirror.top/SKYMirror/PublicRepo/raw/branch/main/SKYMirrorLink.toml
+# ─────────────────────────── relays ──────────────────────────────────
+# EasyTier peer URLs | EasyTier peer 地址:
+#   protocols | 协议: tcp / udp / txt / wss / ws / wg / quic / faketcp
+#   txt:// domain nodes act as DNS-discovery/STUN-like helpers | txt:// 域名节点可作 DNS 发现/打洞辅助
+# Cloud-first | 云端优先: falls back to local cache/built-ins on failure | 异常时回退本地缓存/内置节点
+# Entries are validated | 条目会校验: protocol whitelist | 协议白名单, length | 长度,
+#   max 16 entries | 数量≤16, dedup | 自动去重。Invalid entries are dropped | 非法条目自动丢弃。
+# ─────────────────────────── mod_version / mod_url ───────────────────
+# mod_version: latest mod version for in-game update notices | 模组最新版本号,用于进世界更新提示
+# mod_url: download page (https only) | 下载页(仅 https)
 
-mod_version = "1.0.16"
+mod_version = "26.11.1"
 mod_url = "https://git.skymirror.top/SKYMirror/PublicRepo"
 
 relays = [
