@@ -1,10 +1,4 @@
-# SKYMirrorLink 公共中转节点 + 更新检查
-# 该文件由模组在启动时及每 10 分钟拉取:
-#   https://git.skymirror.top/SKYMirror/PublicRepo/raw/branch/main/SKYMirrorLink.toml
-# relays:EasyTier peer URL 列表(协议支持 tcp/udp/txt/wss/ws/wg/quic/faketcp),
-#        云端优先;云端不可达或数据异常时回退本地缓存/内置节点。
-#        仅做流量中转,无法解密房间内容。
-# # 云镜互联 (SKYMirrorLink) — Public relay nodes & update check | 公共中转节点 + 更新检查
+# 云镜互联 (SKYMirrorLink) — Public relay nodes & update check | 公共中转节点 + 更新检查
 # Fetched by the mod at startup and every 10 minutes | 模组启动时及每 10 分钟拉取:
 #   https://git.skymirror.top/SKYMirror/PublicRepo/raw/branch/main/SKYMirrorLink.toml
 # ─────────────────────────── relays ──────────────────────────────────
