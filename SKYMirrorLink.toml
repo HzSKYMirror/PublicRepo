@@ -7,7 +7,7 @@
 # mod_version:模组最新版本号,高于本地版本时进世界会提示更新;mod_url:下载页(必须 https)。
 # 注意:模组会校验条目合法性(协议白名单/长度/数量上限≤16/自动去重),非法条目直接丢弃。
 
-mod_version = "1.0.9"
+mod_version = "1.0.10"
 mod_url = "https://git.skymirror.top/SKYMirror/PublicRepo"
 
 relays = [
