@@ -13,7 +13,7 @@
 # mod_url: download page (https only) | 下载页(仅 https)
 
 mod_version = "26.11.2"
-mod_url = "https://git.skymirror.top/SKYMirrorPublicTeam/SKYMirrorLink"
+mod_url = "https://git.skymirror.top/SKYMirror/PublicRepo"
 
 relays = [
   "tcp://225284.xyz:11010",
