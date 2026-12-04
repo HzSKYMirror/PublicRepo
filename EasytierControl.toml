@@ -1,0 +1,34 @@
+# 云镜异地组网控制台 (EasytierControl) — 版本检查与公共服务器清单
+# Fetched by easytier-web periodically and on demand:
+#   https://git.skymirror.top/SKYMirror/PublicRepo/raw/branch/main/EasytierControl.toml
+
+# 控制台最新版本号（用于管理员控制台自动检测并提醒更新）
+latest_version = "2.7.1"
+# 发布页 / 仓库地址（仅允许 http / https）
+release_url = "https://git.skymirror.top/SKYMirrorTeam/SKYMirrorEasytier"
+# 可选：更新说明摘要，将在管理员更新提醒中展示
+release_notes = "支持 OIDC 与通用 OAuth 2.0 单点登录、公共服务器展示与快速选用，以及控制台界面优化。"
+
+# 公共服务器节点列表（供用户在控制台「公共服务器」页面浏览、复制或用于创建网络）
+# 支持协议: tcp / udp / txt / wss / ws / wg / quic / faketcp
+# 兼容简单数组 `relays = [...]`（与 SKYMirrorLink.toml 格式一致），
+# 也可以使用下方的 `[[servers]]` 结构附带节点名称、地区与说明：
+#
+# [[servers]]
+# url = "tcp://example.com:11010"
+# name = "示例公共节点"
+# region = "CN"
+# description = "TCP 中转 / 打洞辅助"
+
+relays = [
+  "tcp://225284.xyz:11010",
+  "txt://et2.lctn.cc.cd",
+  "tcp://183.230.36.171:11010",
+  "tcp://easytier.weiai.org.cn:11010",
+  "tcp://et.sumnight.top:11010",
+  "txt://net.qicwken.top",
+  "udp://et.basd1.de:11010",
+  "wss://et.chinokou.cn",
+  "udp://us01.225284.xyz:11010",
+  "wss://et.南梁.com",
+]
