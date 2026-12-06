@@ -3,7 +3,7 @@
 #   https://git.skymirror.top/SKYMirror/PublicRepo/raw/branch/main/EasytierControl.toml
 
 # 控制台最新版本号（用于管理员控制台自动检测并提醒更新）
-latest_version = "26.12.5"
+latest_version = "26.12.6"
 
 # 公共服务器节点列表（供用户在控制台「公共服务器」页面浏览、复制或用于创建网络）
 # 公共服务器由 easytier 社区提供，与本平台无关，不对数据安全做保障，请自行决定是否使用。
